@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "576815895335",
+    "project_id": "crookwatch-e4c75",
+    "storage_bucket": "crookwatch-e4c75.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:576815895335:android:d5299e7d26b4952d1fcf02",
+        "android_client_info": {
+          "package_name": "com.example.crookwatch"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1sfV62BnVKg8ts9eTxgii9hH5Kz27rHs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
